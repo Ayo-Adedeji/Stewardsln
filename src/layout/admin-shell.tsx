@@ -20,6 +20,7 @@ import {
   BarChartIcon,
   BuildingIcon,
   CalendarIcon,
+  ClipboardListIcon,
   GearIcon,
   LayoutGridIcon,
   LogOutIcon,
@@ -91,6 +92,13 @@ export default function AdminShell({
       href: "/records",
       icon: TableIcon,
       count: records.length,
+    },
+    {
+      id: "custom-forms",
+      label: "Custom Forms",
+      mobileLabel: "Forms",
+      href: "/admin/custom-forms",
+      icon: ClipboardListIcon,
     },
     {
       id: "analytics",
@@ -337,10 +345,10 @@ export default function AdminShell({
         </main>
       </div>
 
-      {/* Mobile Fixed Bottom Navigation Bar (Daily Tracker 6-Column Grid) */}
+      {/* Mobile Fixed Bottom Navigation Bar */}
       <nav
         aria-label="Mobile navigation"
-        className="fixed inset-x-0 bottom-0 z-30 grid h-16 grid-cols-6 border-t border-(--ln-border) bg-(--ln-surface)/95 backdrop-blur-md lg:hidden"
+        className="fixed inset-x-0 bottom-0 z-30 grid h-16 grid-cols-7 border-t border-(--ln-border) bg-(--ln-surface)/95 backdrop-blur-md lg:hidden"
       >
         {navItems.map((item) => {
           const Icon = item.icon;
@@ -351,14 +359,14 @@ export default function AdminShell({
               key={item.id}
               href={item.href}
               className={cn(
-                "flex flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors",
+                "flex flex-col items-center justify-center gap-1 px-0.5 text-[10px] font-medium transition-colors",
                 active
                   ? "font-semibold text-brand-600 dark:text-brand-400"
                   : "text-(--ln-fg-muted) hover:text-(--ln-fg-primary)",
               )}
             >
               <Icon className="size-4.5" />
-              <span>{item.mobileLabel}</span>
+              <span className="truncate">{item.mobileLabel}</span>
             </Link>
           );
         })}

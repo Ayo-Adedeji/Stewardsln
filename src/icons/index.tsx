@@ -16,6 +16,7 @@ export { ChevronDownIcon } from "./chevron-down";
 export { ChevronLeftIcon } from "./chevron-left";
 export { ChevronRightIcon } from "./chevron-right";
 export { ChevronUpIcon } from "./chevron-up";
+export { ClipboardListIcon } from "./clipboard-list";
 export { ClockIcon } from "./clock";
 export { ContrastIcon } from "./contrast";
 export { CopyIcon } from "./copy";

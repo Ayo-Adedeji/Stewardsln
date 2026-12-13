@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
         destination: "/settings",
         permanent: false,
       },
+      {
+        source: "/custom-forms",
+        destination: "/admin/custom-forms",
+        permanent: false,
+      },
     ];
   },
 };

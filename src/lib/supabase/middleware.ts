@@ -1,7 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
-const PUBLIC_PATH_PREFIXES = ["/attend", "/login", "/setup", "/invite"];
+const PUBLIC_PATH_PREFIXES = ["/attend", "/forms", "/login", "/setup", "/invite"];
 
 function isPublicPath(pathname: string): boolean {
   return PUBLIC_PATH_PREFIXES.some(
